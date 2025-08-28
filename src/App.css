@@ -1,0 +1,322 @@
+/* GLOBAL STYLES */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+
+body {
+  overflow-x: hidden;
+  
+}
+
+body {
+  background: #080808;
+  color: #ffffff;
+  scroll-behavior: smooth;
+}
+
+#header {
+  width: 100%;
+  /* height: 100vh; */
+  background-size: cover;
+  background-position: center;
+}
+
+.container {
+  padding: 100px;
+ 
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-style: normal;
+  font-size: 60px;
+  font-family: sans-serif bold;
+}
+
+
+.headertext {
+  margin-top: 10%;
+  font-size: 30px;
+}
+
+.headertext h1 {
+  font-size: 60px;
+
+}
+
+.headertext h1 span {
+  color: #ff004f;
+}
+.headertext p{
+  color: #b1b0b0;
+}
+
+/* About Section */
+#about {
+  padding: 30px 0;
+  color: white;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.about-col1 {
+  flex-basis: 45%;
+}
+
+.about-col2 {
+  flex-basis: 45%;
+}
+
+.about-col2 h1 {
+  font-size: 60px;
+  font-weight: 600;
+}
+
+#biker {
+  width: 45vw;
+  height: 80vh;
+  border-radius: 15px;
+}
+
+.tabt {
+  display: flex;
+  margin: 20px 0 40px;
+}
+
+.tab-links {
+  margin-right: 50px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+}
+
+.tab-links::after {
+  content: '';
+  width: 0;
+  height: 3px;
+  background: #ff004f;
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  transition: 0.5s;
+}
+
+.tab-links.active::after {
+  width: 100%;
+}
+
+.tab-contents {
+  display: none;
+}
+
+.tab-contents.ac {
+  display: block;
+}
+
+.tab-contents ul li {
+  list-style: none;
+  margin: 30px 10px;
+}
+
+.tab-contents ul li span {
+  font-size: 20px;
+  color: #ff004f;
+}
+
+/* Contact Section */
+@media only screen and (max-width: 550px) {
+	.contactmargin{
+
+        transform: translateY(10%);
+	}
+} 
+.contactleft {
+  flex-basis: 35%;
+}
+
+.contactright {
+  flex-basis: 45%;
+}
+
+.contactleft p {
+  margin-top: 20px;
+  font-size: 25px;
+  margin-left: 20px;
+}
+
+.contactleft i {
+  color: #ff004f;
+  margin-right: 15px;
+  font-size: 30px;
+  transition: transform 0.5s;
+}
+
+.contactleft i:hover {
+  color: #ffffff;
+  transform: translateY(-5px);
+}
+
+.socialicon {
+  margin-top: 30px;
+  margin-left: 20px;
+}
+
+.contactright form {
+  width: 100%;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: #3c3c3c;
+  padding: 15px;
+  margin: 15px 0;
+  color: #ffffff;
+  font-size: 18px;
+  border-radius: 15px;
+}
+
+/* Buttons */
+.button-44,
+.button-head {
+  background: #e62143;
+  border-radius: 11px;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  font-size: 1.15em;
+  font-weight: 700;
+  justify-content: center;
+  padding: 0.8em 1em;
+  text-align: center;
+  text-shadow: rgba(0, 0, 0, 0.3) 1px 1px 1px;
+  transition: all 0.2s ease-in-out;
+  user-select: none;
+  width: 100%;
+  border: 0;
+}
+
+.button-head {
+  width: 250px;
+}
+
+.button-44:hover,
+.button-head:hover {
+  color: #e62143;
+  transform: translateY(-5px);
+  background: #cfcccc;
+}
+
+/* Glass Background */
+.app-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #2c2c2c, #000000);
+  backdrop-filter: blur(20px);
+  z-index: -1; 
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  padding: 20px;
+}
+
+/* ✅ Responsive Section */
+@media (max-width: 768px) {
+  .container {
+    padding: 60px 5%;
+  }
+
+
+  .logo {
+    font-size: 40px;
+  }
+
+
+  .headertext {
+    margin-top: 30%;
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .headertext h1 {
+    font-size: 36px;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .about-col1,
+  .about-col2,
+  .contactleft,
+  .contactright {
+    flex-basis: 100%;
+  }
+
+  #biker {
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+  }
+
+  .about-col2 h1 {
+    font-size: 36px;
+  }
+
+  .tabt {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .tab-links {
+    margin: 0;
+  }
+
+  form input,
+  form textarea {
+    font-size: 16px;
+  }
+
+  .contactleft p {
+    font-size: 20px;
+    margin-left: 0;
+  }
+
+  .socialicon {
+    margin-left: 0;
+  }
+
+  .button-44,
+  .button-head {
+    width: 100%;
+    font-size: 1em;
+  }
+
+  .button-head {
+    width: 100%;
+  }
+}
+
+
